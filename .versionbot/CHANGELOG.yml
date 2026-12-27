@@ -1,4 +1,14 @@
 - commits:
+    - subject: "patch: Update product-os/flowzone digest to a054ee6"
+      hash: 52c9ee7f34bea8ae9585be013834216919e60f6c
+      body: Update product-os/flowzone
+      footer: {}
+      author: belodetek[bot]
+      nested: []
+  version: 0.2.16
+  title: ""
+  date: 2026-12-27T03:03:10.417Z
+- commits:
     - subject: "patch: Update product-os/flowzone digest to 3af4fc8"
       hash: bde21ac6c89f2c7c0557abe3964766735ea20637
       body: Update product-os/flowzone
